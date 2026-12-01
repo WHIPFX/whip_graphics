@@ -33,7 +33,7 @@ whip_updates 'WHIPFX/whip_graphics'   -- whip_core checks this repository's rele
 --
 -- The look (2.0.0: data/whippy_led_timecycle.xml + client/look_data.lua + client/look_legacy.lua on Legacy;
 -- data/whippy_led_look_snapshots.xml + client/look_snap.lua + client/look_enhanced.lua on Enhanced)
---   GTA VI-style grade tuned shot by shot with the look-dev loop: warm shadows and highlights, soft highlight
+--   A warm grade tuned shot by shot with the look-dev loop: warm shadows and highlights, soft highlight
 --   roll-off, humid cream haze by day, rose dusk, neutral nights. Two parts:
 --     - whippy_look on the extra slot at full strength, rewritten once a second from game hour and weather: the
 --       tuned look in full for clear weathers, partly for overcast/rain/thunder/fog and snow, off for Halloween, plus
